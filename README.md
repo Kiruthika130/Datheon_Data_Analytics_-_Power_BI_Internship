@@ -30,4 +30,4 @@ Analyzed customer churn by tenure cohort, contract, payment method, and service.
 
 The projects use sample datasets provided for the internship tasks.
 
-The projects use sample datasets provided for the internship tasks.
+
