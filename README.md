@@ -6,7 +6,7 @@ This repository contains my completed projects for the Datheon Data Analytics & 
 
 Explored Superstore sales data using Python, Pandas, and visualizations. The analysis covers sales and profit by category, region, and customer segment, monthly trends, and discount patterns.
 
-**Main deliverable:** [Jupyter Notebook](task1_superstore_eda.ipynb)
+**Main deliverable:** [Jupyter Notebook](TASK%201/task1_superstore_eda.ipynb)
 
 ## Task 2 — E-Commerce Sales & Profit Dashboard
 
